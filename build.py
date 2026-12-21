@@ -225,7 +225,7 @@ def strip(p, mode, i):
 
 PROJECTS = [
     dict(slug="sunify", name="Sunify", icon="sun", color="#B07A12",
-         desc="An Android app that shows what your solar panels produce, in real time.", tech="Kotlin, Android"),
+         desc="Estimates what solar panels would save you, from panel area, roof angle, weather and power prices.", tech="Kotlin, Android"),
     dict(slug="spor-shahi", name="Spør Shahi", icon="chat", color=TEAL,
          desc="An AI assistant that answers questions about me, only from facts I gave it.", tech="Python, RAG, Streamlit"),
     dict(slug="bursdagstracker", name="Bursdagstracker", icon="cake", color="#8A4B2A",
