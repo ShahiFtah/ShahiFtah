@@ -184,7 +184,8 @@ def header():
 # ------------------------------------------------------------- project strips
 ICONS = {
     "sun":   ["....#....", ".#.....#.", "...###...", "..#####..", "#.#####.#", "..#####..", "...###...", ".#.....#.", "....#...."],
-    "wave":  [".........", ".##...##.", "#..#.#..#", "....#....", ".........", ".##...##.", "#..#.#..#", "....#....", "........."],
+    "chat":  [".........", ".#######.", "#.......#", "#.#.#.#.#", "#.......#", ".#######.", "..##.....", "..#......", "........."],
+    "cake":  ["..#.#.#..", ".........", "..#.#.#..", "..#.#.#..", ".#######.", ".#.....#.", ".#######.", ".#######.", "#########"],
     "bird":  ["##.....##", "##.....##", "##.....##", ".........", "...##....", "...##....", "##.....##", "##.....##", "##.....##"],
     "note":  ["######...", "#....##..", "#.###.#..", "#......#.", "#.####.#.", "#......#.", "#.###..#.", "#......#.", "########."],
     "bars":  ["........#", "......#.#", "......#.#", "....#.#.#", "....#.#.#", "..#.#.#.#", "..#.#.#.#", "#.#.#.#.#", "#.#.#.#.#"],
@@ -225,8 +226,10 @@ def strip(p, mode, i):
 PROJECTS = [
     dict(slug="sunify", name="Sunify", icon="sun", color="#B07A12",
          desc="An Android app that shows what your solar panels produce, in real time.", tech="Kotlin, Android"),
-    dict(slug="aquaflow", name="AquaFlow", icon="wave", color=TEAL,
-         desc="Water data turned into interactive charts.", tech="TypeScript, Node.js"),
+    dict(slug="spor-shahi", name="Spør Shahi", icon="chat", color=TEAL,
+         desc="An AI assistant that answers questions about me, only from facts I gave it.", tech="Python, RAG, Streamlit"),
+    dict(slug="bursdagstracker", name="Bursdagstracker", icon="cake", color="#8A4B2A",
+         desc="Keeps track of birthdays and sends the greeting by email on the day.", tech="React, Supabase, Vercel"),
     dict(slug="flappy", name="MyOwnFlappyBird", icon="bird", color="#3A4A8C",
          desc="My take on Flappy Bird, with physics I tuned by hand.", tech="TypeScript, HTML, CSS"),
     dict(slug="notes", name="Note-app", icon="note", color=PLUM,
