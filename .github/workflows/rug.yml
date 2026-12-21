@@ -1,0 +1,29 @@
+name: Weave the rug
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # every night, 02:17 UTC
+  workflow_dispatch:        # "Run workflow" button for a manual run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rug
+
+jobs:
+  weave:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q fonttools brotli
+      - run: /tmp/venv/bin/python build.py year
+      - name: Save the new rug
+        run: |
+          git add assets/year-dark.svg assets/year-light.svg
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Weave the rug"
+          git push

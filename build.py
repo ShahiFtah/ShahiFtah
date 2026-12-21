@@ -383,17 +383,18 @@ def build_year():
     try:
         days = fetch_year()
     except Exception as e:
-        print("year: skipped,", e); return
+        print("year: skipped,", e); return False
     for mode in THEME:
         open(f"{HERE}/assets/year-{mode}.svg", "w").write(year(mode, days))
     print("year: built")
+    return True
 
 HEADINGS = {"built": "Things I've built", "tools": "What I work with", "year": "My year, woven"}
 
 if __name__ == "__main__":
     import sys
     if sys.argv[1:] == ["year"]:
-        build_year(); raise SystemExit
+        raise SystemExit(0 if build_year() else 1)   # a failed night shows up as a failed job
     open(f"{HERE}/assets/header.svg", "w").write(header())
     open(f"{HERE}/assets/footer.svg", "w").write(footer())
     for i, p in enumerate(PROJECTS):
