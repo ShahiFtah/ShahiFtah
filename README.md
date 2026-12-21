@@ -6,7 +6,7 @@ I studied computer science at the University of Oslo, and these days I'm doing a
 
 Outside of code I switch between Norwegian, English, Kurdish, Spanish and Arabic, sometimes in the same sentence.
 
-I'm open to internships, part-time developer roles and early-stage startup projects. The easiest way to reach me is [shahi55@outlook.com](mailto:shahi55@outlook.com), or find me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/) and [Credly](https://www.credly.com/users/YOUR-CREDLY/).
+I'm open to internships, part-time developer roles and early-stage startup projects. The easiest way to reach me is [shahi55@outlook.com](mailto:shahi55@outlook.com), or find me on [LinkedIn](https://www.linkedin.com/in/shahiftah/) and [Credly](https://www.credly.com/users/shahi-ftah/).
 
 <br>
 
