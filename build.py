@@ -186,9 +186,9 @@ ICONS = {
     "sun":   ["....#....", ".#.....#.", "...###...", "..#####..", "#.#####.#", "..#####..", "...###...", ".#.....#.", "....#...."],
     "chat":  [".........", ".#######.", "#.......#", "#.#.#.#.#", "#.......#", ".#######.", "..##.....", "..#......", "........."],
     "cake":  ["..#.#.#..", ".........", "..#.#.#..", "..#.#.#..", ".#######.", ".#.....#.", ".#######.", ".#######.", "#########"],
-    "bird":  ["##.....##", "##.....##", "##.....##", ".........", "...##....", "...##....", "##.....##", "##.....##", "##.....##"],
-    "note":  ["######...", "#....##..", "#.###.#..", "#......#.", "#.####.#.", "#......#.", "#.###..#.", "#......#.", "########."],
-    "bars":  ["........#", "......#.#", "......#.#", "....#.#.#", "....#.#.#", "..#.#.#.#", "..#.#.#.#", "#.#.#.#.#", "#.#.#.#.#"],
+    "brain": ["..##.##..", ".###.###.", "####.####", "##.#.#.##", "####.####", "#.##.##.#", "####.####", ".###.###.", "..##.##.."],
+    "hand":  ["...#.#...", ".#.#.#.#.", ".#.#.#.#.", ".#.#.#.#.", ".#######.", "########.", "########.", ".######..", "..####..."],
+    "tiles": ["#########", "#########", ".........", "####.####", "####.####", "####.####", ".........", "######.##", "######.##"],
 }
 THEME = {"dark": dict(text="#ECE4D4", muted="#9EA6BC", stitch="#3A4466"),
          "light": dict(text="#1D2650", muted="#5D6580", stitch="#C9C2B4")}
@@ -228,14 +228,14 @@ PROJECTS = [
          desc="Estimates what solar panels would save you, from panel area, roof angle, weather and power prices.", tech="Kotlin, Android"),
     dict(slug="spor-shahi", name="Spør Shahi", icon="chat", color=TEAL,
          desc="An AI assistant that answers questions about me, only from facts I gave it.", tech="Python, RAG, Streamlit"),
+    dict(slug="dashboard", name="Mitt Dashboard", icon="tiles", color="#5A6B2F",
+         desc="A Windows desktop app with Spotify, weather, to-dos and a focus timer in one small window.", tech="JavaScript, Electron, Spotify API"),
+    dict(slug="second-brain", name="Second Brain", icon="brain", color=PLUM,
+         desc="A notes app that searches by meaning, so you don't need to remember the exact words.", tech="Python, FastAPI, React, TypeScript"),
     dict(slug="bursdagstracker", name="Bursdagstracker", icon="cake", color="#8A4B2A",
          desc="Keeps track of birthdays and sends the greeting by email on the day.", tech="React, Supabase, Vercel"),
-    dict(slug="flappy", name="MyOwnFlappyBird", icon="bird", color="#3A4A8C",
-         desc="My take on Flappy Bird, with physics I tuned by hand.", tech="TypeScript, HTML, CSS"),
-    dict(slug="notes", name="Note-app", icon="note", color=PLUM,
-         desc="A small notes app that keeps everything in your browser.", tech="TypeScript, HTML, CSS"),
-    dict(slug="sorting", name="Sorting-Algorithm", icon="bars", color=MADDER, sep=False,
-         desc="Classic sorting algorithms, written so you can follow them.", tech="Python"),
+    dict(slug="fingers", name="Finger detection", icon="hand", color="#3A4A8C", sep=False,
+         desc="Draw in the air or steer the mouse with your hand, using only a webcam.", tech="Python, MediaPipe, OpenCV"),
 ]
 
 # ------------------------------------------------------------- footer band
